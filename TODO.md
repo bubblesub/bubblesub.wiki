@@ -1,5 +1,3 @@
-# TODO
-
 - research crash in video worker, apparent in tests
 - research regex depreciation warnings
 - add ci badge
