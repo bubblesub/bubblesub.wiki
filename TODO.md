@@ -4,3 +4,4 @@
 - port setup.py to pyproject.toml, split commands into separate binaries
 - start versioning
 - release binaries on pypi, figure out a way to automate it (possibly with travis?)
+- kill scipy dependency (it's used ONLY to write WAV files, which we can do perfectly fine by ourselves)
