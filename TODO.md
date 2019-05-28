@@ -1,5 +1,6 @@
 - research crash in video worker, apparent in tests
 - research regex depreciation warnings
+- research penchant alternatives (https://github.com/barrust/pyspellchecker ?)
 - add ci badge
 - port setup.py to pyproject.toml, split commands into separate binaries
 - start versioning
