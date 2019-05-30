@@ -1,4 +1,5 @@
 - add ci badge
+- decrease ci runtime avoiding `mpv`'s compilation
 - research penchant alternatives (https://github.com/barrust/pyspellchecker ?)
 - port setup.py to pyproject.toml, split commands into separate binaries
 - start versioning
