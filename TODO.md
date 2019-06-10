@@ -1,5 +1,4 @@
 - kill scipy dependency (it's used ONLY to write WAV files, which we can do perfectly fine by ourselves)
-- decrease ci runtime avoiding `mpv`'s compilation
 - research pyenchant alternatives (https://github.com/barrust/pyspellchecker ?)
 - port setup.py to pyproject.toml, split commands into separate binaries
 - start versioning
