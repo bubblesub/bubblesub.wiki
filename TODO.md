@@ -1,12 +1,21 @@
-- kill scipy dependency (it's used ONLY to write WAV files, which we can do perfectly fine by ourselves)
-- research pyenchant alternatives (https://github.com/barrust/pyspellchecker ?)
-- port setup.py to pyproject.toml, split commands into separate binaries
-- start versioning
-- release binaries on pypi, figure out a way to automate it (possibly with travis?)
+# Bubblesub Wishes
+This page contains the list of the features that `bubblesub` wishes to have. If you are a developer, please help us to implement them, thank you in advance for your hard work!
 
-- consider moving libass.py to a separate project, pyass, and consider making pyffms2 and pyass their own binary releases with their own cross compilation docker builds and ci setups
-- fix windows ui problems
+If you want to discuss some of the following features with us, feel free to join our IRC Channel: `#bubblesub` on `irc.rizon.net`
 
-- Look for neural network that could be used for subtitles
+## Bubblesub features
+- Kill `scipy` dependency (it's used ONLY to write WAV files, which we would like to implement them internally)
+- Research `pyenchant` alternatives (https://github.com/barrust/pyspellchecker could be a valid alternative)
+- Port `setup.py` to `pyproject.toml` and split commands into separate binaries
 - Implement a `srt` parser
-- Import the `Lua` + `Moonscript` engine
+- Import the `Lua` + `Moonscript` engine used by `Aegisub`
+
+## Bubblesub on Windows
+- Fix Windows ui problems
+
+## Bubblesub environment
+- Start versioning
+- Release binaries on `pypi`, figure out a way to automate it (possibly with `travis`)
+- Create `bubblesub`'s plugins, that make use of neural network or other techniques, in order to improve the fansubbing process
+- Move `libass.py` to a separate project called `pyass`
+- Create a binary release for `pyffms2` and `pyass` using Docker and CI
