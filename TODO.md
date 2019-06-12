@@ -1,7 +1,7 @@
 # Bubblesub Wishes
-This page contains the list of the features that `bubblesub` wishes to have. If you are a developer, please help us to implement them, thank you in advance for your hard work!
+This page contains the list of all features that `bubblesub` wishes to have. If you are a developer, please help us implementing them, thank you in advance for your hard work!
 
-If you want to discuss some of the following features with us, feel free to join our IRC Channel: `#bubblesub` on `irc.rizon.net`
+If you want to know something more about the following features, feel free to join our IRC Channel: `#bubblesub` on `irc.rizon.net`
 
 ## Bubblesub features
 - Kill `scipy` dependency (it's used ONLY to write WAV files, which we would like to implement them internally)
