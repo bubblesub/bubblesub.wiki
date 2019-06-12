@@ -9,6 +9,7 @@ If you want to discuss some of the following features with us, feel free to join
 - Port `setup.py` to `pyproject.toml` and split commands into separate binaries
 - Implement a `srt` parser
 - Import the `Lua` + `Moonscript` engine used by `Aegisub`
+- Add more tests related to API and missing commands
 
 ## Bubblesub on Windows
 - Fix Windows ui problems
@@ -16,6 +17,6 @@ If you want to discuss some of the following features with us, feel free to join
 ## Bubblesub environment
 - Start versioning
 - Release binaries on `pypi`, figure out a way to automate it (possibly with `travis`)
-- Create `bubblesub`'s plugins, that make use of neural network or other techniques, in order to improve the fansubbing process
+- Create `bubblesub`'s plugins that make use of neural network or other techniques with the aim of improving the fansubbing process
 - Move `libass.py` to a separate project called `pyass`
 - Create a binary release for `pyffms2` and `pyass` using Docker and CI
