@@ -5,14 +5,10 @@ If you want to know something more about the following features, feel free to jo
 
 ## Bubblesub features
 - Kill `scipy` dependency (it's used ONLY to write WAV files, which we would like to implement them internally)
-- Research `pyenchant` alternatives (https://github.com/barrust/pyspellchecker could be a valid alternative)
 - Port `setup.py` to `pyproject.toml` and split commands into separate binaries
 - Implement a `srt` parser
 - Import the `Lua` + `Moonscript` engine used by `Aegisub`
 - Add more tests related to API and missing commands
-
-## Bubblesub on Windows
-- Fix Windows ui problems
 
 ## Bubblesub environment
 - Start versioning
