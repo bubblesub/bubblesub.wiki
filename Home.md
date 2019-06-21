@@ -4,7 +4,6 @@ This page contains the list of all features that `bubblesub` wishes to have. If 
 If you want to know something more about the following features, feel free to join our IRC Channel: `#bubblesub` on `irc.rizon.net`
 
 ## Bubblesub features
-- Kill `scipy` dependency (it's used ONLY to write WAV files, which we would like to implement them internally)
 - Port `setup.py` to `pyproject.toml` and split commands into separate binaries
 - Implement a `srt` parser
 - Import the `Lua` + `Moonscript` engine used by `Aegisub`
